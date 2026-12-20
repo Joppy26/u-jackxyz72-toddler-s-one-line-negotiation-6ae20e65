@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-LINE = "Okay, lights off, but tell the dark it has to stay in the hallway and not touch my dinosaurs."
+LINE = "Fine, I'll nap, but only my eyes sleep, my ears stay up in case the crackers need me."
 
 
 def main() -> None:

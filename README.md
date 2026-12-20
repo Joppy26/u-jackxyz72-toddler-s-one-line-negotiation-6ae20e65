@@ -6,13 +6,13 @@
 
 Bounty: https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65
 
-> Okay, lights off, but tell the dark it has to stay in the hallway and not touch my dinosaurs.
+> Fine, I'll nap, but only my eyes sleep, my ears stay up in case the crackers need me.
 
 ## Approach
 
-Candidates considered included a peas-staring contest ("I'll eat the peas if they stop looking at me first, then it's fair."), a story-book race ("One more story, but if the bear falls asleep before me, I win and we start again."), slow-blink practice for tomorrow, and a promise to sleep so well nobody has to say shhh. The dark-in-the-hallway bargain won because the concession is real (lights off, no stalling) and the condition is pure toddler logic: the dark is a person who can be given rules, and the thing actually at stake is not sleep but the dinosaurs.
+Candidates considered included a peas-staring contest ("I'll eat the peas if they stop looking at me first, then it's fair."), a story-book race ("One more story, but if the bear falls asleep before me, I win and we start again."), and an earlier submitted draft about telling the dark to stay in the hallway and not touch the dinosaurs. That draft was revised out because its syntax sounded too adult and the fear-of-the-dark premise was familiar.
 
-The first draft was "Okay, lights off, but only if the dark stays in the hallway and doesn't touch my dinosaurs." One revision sharpened it to "tell the dark it has to..." so the toddler is not just setting a condition but deputising the parent to go negotiate with the dark, which is funnier, more in a child's voice, and lands the dinosaur punchline at the end. The final line is 93 characters, 94 including the trailing newline, inside the 120-character limit.
+The nap bargain won on toddler voice and freshness: "Fine" is the begrudging opener, only the eyes agree to sleep while the ears "stay up" (both literally listening and staying up late), and the punchline reverses the real motive, the crackers need the toddler rather than the toddler wanting a snack. The final line is 85 characters, 86 including the trailing newline, inside the 119-character limit for the line.
 
 ## Run
 
